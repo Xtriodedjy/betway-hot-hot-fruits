@@ -1,0 +1,6 @@
+{
+  "channels": [
+    { "name": "Demo News", "url": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4" },
+    { "name": "Demo Sports", "url": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" }
+  ]
+}
